@@ -6,6 +6,14 @@ document.write(unescape("%3Cscript src='"+po_host+"leads.leadsmartinc.com/js/emb
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('js',new Date());gtag('config','G-0W7LYWDY9V');
+<script id="ldr-events">
+(function(){if(window.__ldrEv)return;window.__ldrEv=1;
+function s(n,p){var d=Object.assign({page_path:location.pathname},p||{});if(typeof gtag==='function'){gtag('event',n,d);return}if(window.dataLayer){window.dataLayer.push(Object.assign({event:n},d))}}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(!a)return;
+s('call_click',{phone:(a.getAttribute('href')||'').replace(/^tel:/i,'').trim(),link_text:(a.textContent||'').trim().slice(0,40),placement:a.closest('header')?'header':(a.closest('footer')?'footer':'body')})},true);
+document.addEventListener('submit',function(e){s('lead_form_submit',{form_id:e.target.id||'',form_name:e.target.getAttribute('name')||''})},true);
+})();
+</script>
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(!a)return;var n=(a.getAttribute('href')||'').replace(/^tel:/i,'').trim();gtag('event','tel_click',{event_label:n,link_url:a.href});},true);
 </script>
 </head><body><a class="skip" href="#main">Skip to content</a><div class="notice"><div><strong>Smell gas or hear hissing?</strong> Leave immediately. Do not operate switches, appliances, or phones until safely outside. From a safe distance, call <a href="tel:911">911</a> and your gas utility. Do not return until responders say it is safe. <strong>CO alarm sounding?</strong> Go outside to fresh air and call 911. Do not return until responders say it is safe. <a href="https://www.kansasgasservice.com/report-emergency">Gas safety guidance ↗</a></div></div><header><div class="header-inner"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true">W<span>H</span></span><span>Wichita<br><small>WATER HEATER HELP</small></span></a><div class="header-right"><div class="referral">INDEPENDENT REFERRAL SERVICE<br><span>Providers set pricing & availability</span></div><a class="header-phone" href="tel:+18774348197">(877) 434-8197 <span>↗</span></a></div></div><nav aria-label="Main navigation"><div><a href="/">Home</a><a href="water-heater-repair" aria-current="page">Repair</a><a href="water-heater-replacement">Replacement</a><a href="tankless-water-heaters">Tankless</a><a href="water-heater-leaking">Leaks & safety</a><a href="about">How it works</a></div></nav></header><main id="main"><section class="hero inner-hero"><div class="hero-content"><div class="hero-copy"><span class="eyebrow">WICHITA, KANSAS &nbsp; / &nbsp; WATER HEATER GUIDE</span>

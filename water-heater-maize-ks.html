@@ -17,6 +17,14 @@ document.write(unescape("%3Cscript src='"+po_host+"leads.leadsmartinc.com/js/emb
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('js',new Date());gtag('config','G-0W7LYWDY9V');
+<script id="ldr-events">
+(function(){if(window.__ldrEv)return;window.__ldrEv=1;
+function s(n,p){var d=Object.assign({page_path:location.pathname},p||{});if(typeof gtag==='function'){gtag('event',n,d);return}if(window.dataLayer){window.dataLayer.push(Object.assign({event:n},d))}}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(!a)return;
+s('call_click',{phone:(a.getAttribute('href')||'').replace(/^tel:/i,'').trim(),link_text:(a.textContent||'').trim().slice(0,40),placement:a.closest('header')?'header':(a.closest('footer')?'footer':'body')})},true);
+document.addEventListener('submit',function(e){s('lead_form_submit',{form_id:e.target.id||'',form_name:e.target.getAttribute('name')||''})},true);
+})();
+</script>
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(!a)return;var n=(a.getAttribute('href')||'').replace(/^tel:/i,'').trim();gtag('event','tel_click',{event_label:n,link_url:a.href});},true);
 </script>
 </head>
